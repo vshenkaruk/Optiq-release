@@ -1,1 +1,1 @@
-{"version":"7.1.0","sha256":"70b9aba76486eb57a8e5406d11622e64367f8ff8336994c09a86cca3df234e1a","notes":"New Night Vision filters: Gain (1-16x), true CLAHE (clip limit + grid size) and Unsharp Mask (radius + amount). New built-in presets: Rust Night (CLAHE) and Mid Day Dark.","date":"2026-11-29T23:18:03.152Z"}
+{"version":"7.2.0","sha256":"0996b8a0734fc54010d1f031144fbd92f5f902e97e51ac074a3befd4552115f9","notes":"Optiq 7.2.0","date":"2026-11-29T23:41:43.189Z"}
