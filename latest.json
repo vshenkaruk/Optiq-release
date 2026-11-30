@@ -1,1 +1,1 @@
-{"version":"7.3.0","sha256":"e533bf33ef7360068c35221bb129e291e630b7201a69c246e20835129114dfa5","notes":"New presets: Rust Night Bright, Rust Night Light Lift, Rust Night Edges. New Light Lift night filter. Fixes Rust Night presets not applying, adds Save filtered screenshot, improves Glass transparency.","date":"2026-11-30T00:13:24.329Z"}
+{"version":"7.4.0","sha256":"c4f238870489ac540642c85390f7ca351d44ab005848ed4526a0ee89453cedad","notes":"Presets cleaned up: Rust › Night time (CLAHE, Edges)","date":"2026-11-30T00:39:02.020Z"}
