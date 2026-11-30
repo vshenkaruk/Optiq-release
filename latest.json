@@ -1,1 +1,1 @@
-{"version":"7.2.0","sha256":"0996b8a0734fc54010d1f031144fbd92f5f902e97e51ac074a3befd4552115f9","notes":"Optiq 7.2.0","date":"2026-11-29T23:41:43.189Z"}
+{"version":"7.3.0","sha256":"e533bf33ef7360068c35221bb129e291e630b7201a69c246e20835129114dfa5","notes":"New presets: Rust Night Bright, Rust Night Light Lift, Rust Night Edges. New Light Lift night filter. Fixes Rust Night presets not applying, adds Save filtered screenshot, improves Glass transparency.","date":"2026-11-30T00:13:24.329Z"}
